@@ -27,4 +27,8 @@ Two questions were left. How often should something be recorded? And how would a
 
 K2G later became AiAkiv, which does not replace your documents. What it keeps is the part that documents tend to lose: the reason something changed. A memory tool runs into the same problem of too many records, and later posts in this journal cover how that went.
 
+---
+
+**Next:** [The First Commit Behind AiAkiv: Why I Started With a Knowledge Graph](https://www.aiakiv.com/blog/en/devlog-2-first-commit)
+
 **What is AiAkiv?** AiAkiv is a shared memory for AI assistants. It keeps your decisions and the reasons behind them, so Claude, ChatGPT and your teammates can pick up where the last conversation ended. You can learn more at [aiakiv.com](https://aiakiv.com).

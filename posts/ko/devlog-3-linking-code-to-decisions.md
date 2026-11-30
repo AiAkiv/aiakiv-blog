@@ -23,4 +23,8 @@ tags: [개발기, 설계]
 
 진짜 시험은 그 뒤에 왔습니다. 4월 12일, K2G를 K2G 자체 저장소에 적용해 코드와 그 코드를 설명하는 문서를 서로 찾아 연결할 수 있는지 확인했습니다. 이 시험은 따로 한 편으로 다룹니다.
 
+---
+
+**앞 편:** [AiAkiv의 첫 커밋: 지식 그래프에서 시작한 이유](https://www.aiakiv.com/blog/ko/devlog-2-first-commit)
+
 **AiAkiv란?** AiAkiv는 여러 AI가 함께 쓰는 기억입니다. 결정과 그 이유를 보관해 두기 때문에, Claude와 ChatGPT, 그리고 팀 동료가 지난 대화가 끝난 곳에서 이어 갈 수 있습니다. 자세한 내용은 [aiakiv.com](https://aiakiv.com) 에서 볼 수 있습니다.

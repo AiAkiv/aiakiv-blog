@@ -23,4 +23,8 @@ A Phase 0 guide from the same day described the first modules and how data moved
 
 The real test came later. On April 12, K2G was run on its own repository to see whether it could match code to the documents that explained it, and that test has its own post.
 
+---
+
+**Previous:** [The First Commit Behind AiAkiv: Why I Started With a Knowledge Graph](https://www.aiakiv.com/blog/en/devlog-2-first-commit)
+
 **What is AiAkiv?** AiAkiv is a shared memory for AI assistants. It keeps your decisions and the reasons behind them, so Claude, ChatGPT and your teammates can pick up where the last conversation ended. You can learn more at [aiakiv.com](https://aiakiv.com).

@@ -27,4 +27,8 @@ tags: [개발기, 설계]
 
 K2G는 나중에 AiAkiv가 되었습니다. AiAkiv는 문서를 대신하는 도구가 아닙니다. 문서가 잃어버리기 쉬운 것, 곧 왜 바뀌었는지를 지키는 도구입니다. 기억 도구 역시 기록이 너무 많아지는 문제를 똑같이 겪었는데, 그 이야기는 뒤의 편들에서 다룹니다.
 
+---
+
+**다음 편:** [AiAkiv의 첫 커밋: 지식 그래프에서 시작한 이유](https://www.aiakiv.com/blog/ko/devlog-2-first-commit)
+
 **AiAkiv란?** AiAkiv는 여러 AI가 함께 쓰는 기억입니다. 결정과 그 이유를 보관해 두기 때문에, Claude와 ChatGPT, 그리고 팀 동료가 지난 대화가 끝난 곳에서 이어 갈 수 있습니다. 자세한 내용은 [aiakiv.com](https://aiakiv.com) 에서 볼 수 있습니다.

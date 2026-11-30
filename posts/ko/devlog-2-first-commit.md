@@ -25,4 +25,10 @@ tags: [개발기, 설계]
 
 3월 5일에는 이 모든 것이 아직 구상이었습니다. 나흘 뒤 설계 작업에서 이 구상은 소프트웨어 유지보수라는 구체적인 질문으로 좁혀집니다. 기획도 코드도 바뀌고 나면, 처음의 설계 의도는 얼마나 되찾을 수 있을까요?
 
+---
+
+**앞 편:** [분명 논의했는데 아무도 기억하지 못한다: 마크다운 문서 100개와 잊어버린 AI](https://www.aiakiv.com/blog/ko/devlog-1-before-the-first-commit)
+
+**다음 편:** [코드가 바뀌어도 설계 의도를 찾을 수 있을까? 코드와 설계 결정을 연결하기](https://www.aiakiv.com/blog/ko/devlog-3-linking-code-to-decisions)
+
 **AiAkiv란?** AiAkiv는 여러 AI가 함께 쓰는 기억입니다. 결정과 그 이유를 보관해 두기 때문에, Claude와 ChatGPT, 그리고 팀 동료가 지난 대화가 끝난 곳에서 이어 갈 수 있습니다. 자세한 내용은 [aiakiv.com](https://aiakiv.com) 에서 볼 수 있습니다.

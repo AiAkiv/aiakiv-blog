@@ -25,4 +25,10 @@ The graph database itself did not last. By late April the storage was being rebu
 
 On March 5, all of this was still a concept. Four days later, the design work narrowed it to a software maintenance question: when the plan and the code have both moved on, how much of the original intent can someone still recover?
 
+---
+
+**Previous:** [We Talked About This Once: 100 Markdown Files and an AI That Forgot](https://www.aiakiv.com/blog/en/devlog-1-before-the-first-commit)
+
+**Next:** [Can Code Remember Why It Was Written? Linking Code to Design Decisions](https://www.aiakiv.com/blog/en/devlog-3-linking-code-to-decisions)
+
 **What is AiAkiv?** AiAkiv is a shared memory for AI assistants. It keeps your decisions and the reasons behind them, so Claude, ChatGPT and your teammates can pick up where the last conversation ended. You can learn more at [aiakiv.com](https://aiakiv.com).
