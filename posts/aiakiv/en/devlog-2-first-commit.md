@@ -11,7 +11,7 @@ tags: [devlog, design]
 
 *AiAkiv Development Journal, Part 2: March 5, 2026*
 
-![The March 5, 2026 entry pairs the initial K2G commit with a concept note.](../../images/devlog-2-first-commit-en.svg)
+![The March 5, 2026 entry pairs the initial K2G commit with a concept note.](../../../images/devlog-2-first-commit-en.svg)
 
 The earliest K2G records I can trace are dated March 5, 2026: an initial commit and a concept note. The commit message is short enough to quote in full: “Initial commit.” Back then the project was called K2G, short for Knowledge to Graph, and the AiAkiv name did not arrive until June.
 
@@ -27,8 +27,8 @@ On March 5, all of this was still a concept. Four days later, the design work na
 
 ---
 
-**Previous:** [We Talked About This Once: 100 Markdown Files and an AI That Forgot](https://www.aiakiv.com/blog/en/devlog-1-before-the-first-commit)
+**Previous:** [We Talked About This Once: 100 Markdown Files and an AI That Forgot](https://www.aiakiv.com/blog/aiakiv/en/devlog-1-before-the-first-commit)
 
-**Next:** [Can Code Remember Why It Was Written? Linking Code to Design Decisions](https://www.aiakiv.com/blog/en/devlog-3-linking-code-to-decisions)
+**Next:** [Can Code Remember Why It Was Written? Linking Code to Design Decisions](https://www.aiakiv.com/blog/aiakiv/en/devlog-3-linking-code-to-decisions)
 
 **What is AiAkiv?** AiAkiv is a shared memory for AI assistants. It keeps your decisions and the reasons behind them, so Claude, ChatGPT and your teammates can pick up where the last conversation ended. You can learn more at [aiakiv.com](https://aiakiv.com).

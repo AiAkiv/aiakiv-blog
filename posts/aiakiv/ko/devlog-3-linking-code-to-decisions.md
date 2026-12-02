@@ -11,7 +11,7 @@ tags: [개발기, 설계]
 
 *AiAkiv 개발기 3편: 2026년 3월 9일*
 
-![코드의 입력 검사에서 호환성 결정과 구형 클라이언트의 요구사항까지 연결된다.](../../images/devlog-3-linking-code-to-decisions-ko.svg)
+![코드의 입력 검사에서 호환성 결정과 구형 클라이언트의 요구사항까지 연결된다.](../../../images/devlog-3-linking-code-to-decisions-ko.svg)
 
 지어낸 예시로 문제를 살펴보겠습니다. 파일을 열어 중복처럼 보이는 검사 하나를 지우려는 참입니다. 코드를 보면 어떤 입력을 거르는지 알 수 있고, 검사를 지워도 테스트는 그대로 통과합니다. 보이지 않는 것은 그 검사를 처음 넣은 이유입니다. 테스트에는 없는 형식으로 데이터를 보내는 구형 클라이언트 때문에 넣은 것은 아닐까요?
 
@@ -25,6 +25,6 @@ tags: [개발기, 설계]
 
 ---
 
-**앞 편:** [AiAkiv의 첫 커밋: 지식 그래프에서 시작한 이유](https://www.aiakiv.com/blog/ko/devlog-2-first-commit)
+**앞 편:** [AiAkiv의 첫 커밋: 지식 그래프에서 시작한 이유](https://www.aiakiv.com/blog/aiakiv/ko/devlog-2-first-commit)
 
 **AiAkiv란?** AiAkiv는 여러 AI가 함께 쓰는 기억입니다. 결정과 그 이유를 보관해 두기 때문에, Claude와 ChatGPT, 그리고 팀 동료가 지난 대화가 끝난 곳에서 이어 갈 수 있습니다. 자세한 내용은 [aiakiv.com](https://aiakiv.com) 에서 볼 수 있습니다.

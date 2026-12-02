@@ -11,7 +11,7 @@ tags: [devlog, design]
 
 *AiAkiv Development Journal, Part 3: March 9, 2026*
 
-![A check in the code links to a compatibility decision, which leads back to an older client's input format.](../../images/devlog-3-linking-code-to-decisions-en.svg)
+![A check in the code links to a compatibility decision, which leads back to an older client's input format.](../../../images/devlog-3-linking-code-to-decisions-en.svg)
 
 Here is a made-up example of the problem. You open a file to remove a check that looks redundant. The code shows which input it rejects, and the tests still pass after the change. What you cannot see is why someone added the check in the first place. Was it a safeguard for an older client that still sends data in a format the tests never check?
 
@@ -25,6 +25,6 @@ The real test came later. On April 12, K2G was run on its own repository to see 
 
 ---
 
-**Previous:** [The First Commit Behind AiAkiv: Why I Started With a Knowledge Graph](https://www.aiakiv.com/blog/en/devlog-2-first-commit)
+**Previous:** [The First Commit Behind AiAkiv: Why I Started With a Knowledge Graph](https://www.aiakiv.com/blog/aiakiv/en/devlog-2-first-commit)
 
 **What is AiAkiv?** AiAkiv is a shared memory for AI assistants. It keeps your decisions and the reasons behind them, so Claude, ChatGPT and your teammates can pick up where the last conversation ended. You can learn more at [aiakiv.com](https://aiakiv.com).

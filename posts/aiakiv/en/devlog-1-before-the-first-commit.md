@@ -11,7 +11,7 @@ tags: [devlog, design]
 
 *AiAkiv Development Journal, Part 1: before the first commit*
 
-![A decision in a stack of Markdown files leads to a broken link and an unanswered question.](../../images/devlog-1-before-the-first-commit-en.svg)
+![A decision in a stack of Markdown files leads to a broken link and an unanswered question.](../../../images/devlog-1-before-the-first-commit-en.svg)
 
 By the time the same issue came up again, my game project had more than a hundred Markdown files. I was sure we had talked about it before. I could remember having the conversation, but not what we decided or why. The AI couldn’t either.
 
@@ -29,6 +29,6 @@ K2G later became AiAkiv, which does not replace your documents. What it keeps is
 
 ---
 
-**Next:** [The First Commit Behind AiAkiv: Why I Started With a Knowledge Graph](https://www.aiakiv.com/blog/en/devlog-2-first-commit)
+**Next:** [The First Commit Behind AiAkiv: Why I Started With a Knowledge Graph](https://www.aiakiv.com/blog/aiakiv/en/devlog-2-first-commit)
 
 **What is AiAkiv?** AiAkiv is a shared memory for AI assistants. It keeps your decisions and the reasons behind them, so Claude, ChatGPT and your teammates can pick up where the last conversation ended. You can learn more at [aiakiv.com](https://aiakiv.com).

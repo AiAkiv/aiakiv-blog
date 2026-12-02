@@ -13,6 +13,6 @@ AiAkiv is a long-term memory service for AI agents. Several AI tools and teammat
 
 On this blog we will share the design decisions we make while building AiAkiv, and notes from the work itself. We will write down what we chose, why we chose it, and what worked or did not once we tried it.
 
-You can follow new posts by RSS. Add [https://www.aiakiv.com/blog/en/rss.xml](/blog/en/rss.xml) to your feed reader for English posts, or [https://www.aiakiv.com/blog/ko/rss.xml](/blog/ko/rss.xml) for Korean posts.
+You can follow new posts by RSS. Add [https://www.aiakiv.com/blog/aiakiv/en/rss.xml](/blog/aiakiv/en/rss.xml) to your feed reader for English posts, or [https://www.aiakiv.com/blog/aiakiv/ko/rss.xml](/blog/aiakiv/ko/rss.xml) for Korean posts.
 
 How to connect and use AiAkiv is covered in the [help docs](/docs?lang=en). The blog does not replace them. It covers the background and the process that do not fit in the docs.

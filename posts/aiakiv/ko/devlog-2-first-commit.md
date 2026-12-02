@@ -11,7 +11,7 @@ tags: [개발기, 설계]
 
 *AiAkiv 개발기 2편: 2026년 3월 5일*
 
-![2026년 3월 5일의 첫 커밋과 콘셉트 메모가 나란히 놓여 있다.](../../images/devlog-2-first-commit-ko.svg)
+![2026년 3월 5일의 첫 커밋과 콘셉트 메모가 나란히 놓여 있다.](../../../images/devlog-2-first-commit-ko.svg)
 
 지금 찾아볼 수 있는 가장 오래된 K2G 기록은 2026년 3월 5일의 것으로, 초기 커밋 하나와 콘셉트 메모 하나입니다. 커밋 메시지는 ‘Initial commit’(최초 커밋)이 전부입니다. 당시 프로젝트 이름은 Knowledge to Graph를 줄인 K2G였고, AiAkiv라는 이름은 6월이 되어서야 붙었습니다.
 
@@ -27,8 +27,8 @@ tags: [개발기, 설계]
 
 ---
 
-**앞 편:** [분명 논의했는데 아무도 기억하지 못한다: 마크다운 문서 100개와 잊어버린 AI](https://www.aiakiv.com/blog/ko/devlog-1-before-the-first-commit)
+**앞 편:** [분명 논의했는데 아무도 기억하지 못한다: 마크다운 문서 100개와 잊어버린 AI](https://www.aiakiv.com/blog/aiakiv/ko/devlog-1-before-the-first-commit)
 
-**다음 편:** [코드가 바뀌어도 설계 의도를 찾을 수 있을까? 코드와 설계 결정을 연결하기](https://www.aiakiv.com/blog/ko/devlog-3-linking-code-to-decisions)
+**다음 편:** [코드가 바뀌어도 설계 의도를 찾을 수 있을까? 코드와 설계 결정을 연결하기](https://www.aiakiv.com/blog/aiakiv/ko/devlog-3-linking-code-to-decisions)
 
 **AiAkiv란?** AiAkiv는 여러 AI가 함께 쓰는 기억입니다. 결정과 그 이유를 보관해 두기 때문에, Claude와 ChatGPT, 그리고 팀 동료가 지난 대화가 끝난 곳에서 이어 갈 수 있습니다. 자세한 내용은 [aiakiv.com](https://aiakiv.com) 에서 볼 수 있습니다.

@@ -11,7 +11,7 @@ tags: [개발기, 설계]
 
 *AiAkiv 개발기 1편: 첫 커밋 이전*
 
-![기획서에 남은 결정에서 출발한 연결선이 그 이유에 닿기 전에 끊긴다.](../../images/devlog-1-before-the-first-commit-ko.svg)
+![기획서에 남은 결정에서 출발한 연결선이 그 이유에 닿기 전에 끊긴다.](../../../images/devlog-1-before-the-first-commit-ko.svg)
 
 같은 문제가 다시 나왔을 때, 만들던 게임 프로젝트의 마크다운 문서는 이미 백 개를 넘긴 상태였습니다. 분명 전에 이야기한 일이었습니다. 대화를 나눈 기억은 있는데, 어떤 결론을 내렸고 왜 그렇게 정했는지는 떠오르지 않았습니다. AI도 마찬가지였습니다.
 
@@ -29,6 +29,6 @@ K2G는 나중에 AiAkiv가 되었습니다. AiAkiv는 문서를 대신하는 도
 
 ---
 
-**다음 편:** [AiAkiv의 첫 커밋: 지식 그래프에서 시작한 이유](https://www.aiakiv.com/blog/ko/devlog-2-first-commit)
+**다음 편:** [AiAkiv의 첫 커밋: 지식 그래프에서 시작한 이유](https://www.aiakiv.com/blog/aiakiv/ko/devlog-2-first-commit)
 
 **AiAkiv란?** AiAkiv는 여러 AI가 함께 쓰는 기억입니다. 결정과 그 이유를 보관해 두기 때문에, Claude와 ChatGPT, 그리고 팀 동료가 지난 대화가 끝난 곳에서 이어 갈 수 있습니다. 자세한 내용은 [aiakiv.com](https://aiakiv.com) 에서 볼 수 있습니다.

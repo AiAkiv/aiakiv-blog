@@ -1,0 +1,9 @@
+order = 1
+
+[ko]
+title = "AiAkiv 개발 블로그"
+description = "AI 에이전트를 위한 장기 기억 서비스 AiAkiv 를 만들며 내린 설계 결정과 작업 기록을 나눕니다."
+
+[en]
+title = "AiAkiv dev blog"
+description = "Design decisions and work notes from building AiAkiv, a long-term memory service for AI agents."
