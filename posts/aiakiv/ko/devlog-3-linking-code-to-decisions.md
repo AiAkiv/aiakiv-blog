@@ -27,4 +27,6 @@ tags: [개발기, 설계]
 
 **앞 편:** [AiAkiv의 첫 커밋: 지식 그래프에서 시작한 이유](https://www.aiakiv.com/blog/aiakiv/ko/devlog-2-first-commit)
 
+**다음 편:** [코드와 소설이 왜 같은 프로토타입에 있었을까? 문제는 맥락을 어떻게 보존하느냐였다](https://www.aiakiv.com/blog/aiakiv/ko/devlog-4-code-and-fiction-in-one-prototype)
+
 **AiAkiv란?** AiAkiv는 여러 AI가 함께 쓰는 기억입니다. 결정과 그 이유를 보관해 두기 때문에, Claude와 ChatGPT, 그리고 팀 동료가 지난 대화가 끝난 곳에서 이어 갈 수 있습니다. 자세한 내용은 [aiakiv.com](https://aiakiv.com) 에서 볼 수 있습니다.

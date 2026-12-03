@@ -27,4 +27,6 @@ The real test came later. On April 12, K2G was run on its own repository to see 
 
 **Previous:** [The First Commit Behind AiAkiv: Why I Started With a Knowledge Graph](https://www.aiakiv.com/blog/aiakiv/en/devlog-2-first-commit)
 
+**Next:** [Why Code and Fiction Belonged in the Same Prototype: The Real Problem Was Keeping Context](https://www.aiakiv.com/blog/aiakiv/en/devlog-4-code-and-fiction-in-one-prototype)
+
 **What is AiAkiv?** AiAkiv is a shared memory for AI assistants. It keeps your decisions and the reasons behind them, so Claude, ChatGPT and your teammates can pick up where the last conversation ended. You can learn more at [aiakiv.com](https://aiakiv.com).
